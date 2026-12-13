@@ -10,55 +10,13 @@
 <br>
 
 <!-- ═══════════════════════════  ABOUT  ═══════════════════════════ -->
-<h3 align="center">✦ about me ✦</h3>
-
-<p align="center">
-  Hi, I'm <b>Ashley</b>. I build things where code meets music and play:<br>
-  a Miku-themed rhythm game, a theme studio for Blackboard, and an ML app that finds songs you'll love.<br>
-  <i>(EDIT ME: add a line about where you study or work, and what you're after next.)</i>
-</p>
-
-<div align="center">
-
-| 🔭 building | 🌱 learning | 💬 ask me about | ⚡ fun fact |
-| :---: | :---: | :---: | :---: |
-| more-like-this | audio ML | rhythm games & Miku | EDIT ME |
-
-</div>
+<img src="./about.svg" width="100%" alt="About me. Hi! I'm Ashley, welcome to my space. I love building things where software meets graphic design: functional, intuitive, and visually pleasing.">
 
 <br>
 
 <!-- ═══════════════════════════  PROJECTS  ═══════════════════════════ -->
-<h3 align="center">✦ featured work ✦</h3>
-
-<div align="center">
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/ashldny/petal-musica">
-        <img src="https://github-stats-extended.vercel.app/api/pin/?username=ashldny&repo=petal-musica&bg_color=17161e&title_color=b1a8ee&text_color=c9c4e4&icon_color=e8b3dd&hide_border=true&border_radius=12" width="100%" alt="petal-musica">
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/ashldny/more-like-this">
-        <img src="https://github-stats-extended.vercel.app/api/pin/?username=ashldny&repo=more-like-this&bg_color=17161e&title_color=b1a8ee&text_color=c9c4e4&icon_color=e8b3dd&hide_border=true&border_radius=12" width="100%" alt="more-like-this">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/ashldny/bb-atelier">
-        <img src="https://github-stats-extended.vercel.app/api/pin/?username=ashldny&repo=bb-atelier&bg_color=17161e&title_color=b1a8ee&text_color=c9c4e4&icon_color=e8b3dd&hide_border=true&border_radius=12" width="100%" alt="bb-atelier">
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/ashldny/zad">
-        <img src="https://github-stats-extended.vercel.app/api/pin/?username=ashldny&repo=zad&bg_color=17161e&title_color=b1a8ee&text_color=c9c4e4&icon_color=e8b3dd&hide_border=true&border_radius=12" width="100%" alt="zad">
-      </a>
-    </td>
-  </tr>
-</table>
-</div>
+<!-- Four slices of one constellation; keep them on ONE line with no spaces between, or gaps appear. -->
+<p align="center"><a href="https://github.com/ashldny/petal-musica"><img src="./constellation-1.svg" width="25%" alt="petal-musica: A Miku-themed rhythm game"></a><a href="https://github.com/ashldny/more-like-this"><img src="./constellation-2.svg" width="25%" alt="more-like-this: Music discovery powered by audio ML"></a><a href="https://github.com/ashldny/bb-atelier"><img src="./constellation-3.svg" width="25%" alt="bb-atelier: A theme studio for Blackboard (Chrome extension)"></a><a href="https://www.linkedin.com/posts/ashley-danoy-ab606a269_we-didnt-win-the-nasa-space-apps-challenge-ugcPost-7527825108166582272-vjpF/"><img src="./constellation-4.svg" width="25%" alt="Vectra (NASA Space Apps 2026, team of 6): a Mars VR helmet display built on real NASA data"></a></p>
 
 <br>
 
