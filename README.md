@@ -1,5 +1,5 @@
 <!-- ═══════════════════════════  HEADER  ═══════════════════════════ -->
-<img src="./assets/meteor-header.svg" width="100%" alt="Ashley Danoy — code, music & falling stars">
+<img src="./meteor-header.svg" width="100%" alt="Ashley Danoy — code, music & falling stars">
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=B8CCFF&center=true&vCenter=true&width=620&lines=%3E+whoami;Ashley+Danoy+%E2%80%A2+developer;rhythm+games%2C+browser+extensions+%26+music+ML;currently+building+more-like-this" alt="typing intro">
