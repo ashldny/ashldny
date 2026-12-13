@@ -20,4 +20,4 @@
 
 <br>
 
-<p align="center"><sub>✦ thanks for stopping by — make a wish before you go ✦</sub></p>
+<p align="center"><sub>✦ thanks for stopping by - make a wish before you go ✦</sub></p>
